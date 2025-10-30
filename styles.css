@@ -1,0 +1,162 @@
+body {
+background-color: #fdfefe;
+font-family: Inter;
+margin: 20px;
+padding: 1em;
+color: #2e2d2d;
+}
+
+header {
+  background-color: #134686;
+  color: #feb21a;
+  padding: 3rem;
+  margin: 20px;
+  text-align: center;
+  font-size: 3rem;
+  letter-spacing: 5px;
+  font-weight: bold;
+  text-decoration: underline overline #feb21a;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  padding: 1rem;
+  gap: 1rem;
+
+}
+
+nav {
+background-color: #134686;
+color: #fdfefe;
+padding: 1rem;
+font-size: 1.5rem;
+text-align: center;
+letter-spacing: 2px;
+line-height: 3rem;
+font-weight: bold;
+flex: 1;
+}
+
+
+article {
+  background-color: #134686;
+  color: #fdfefe;
+  padding: 1rem;
+  margin: 0px 20px;
+  font-size: 1.5 rem;
+  letter-spacing: 2px;
+  line-height: 2rem;
+  font-weight: bold;
+  display: flex;
+  flex: 2;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+
+aside {
+    background-color: #feb21a;
+    color: #2e2d2d;
+    padding: 1.5rem;
+    border-left: 25px solid #ed3f27;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 1rem;
+    font-size: 3rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+
+}
+
+h1 {
+  font-family: Inter, sans-serif;
+  font-size: 4rem;
+  color: #feb21a;
+}
+
+h2 {
+  font-family: Inter, sans-serif;
+  font-size: 3rem;
+  color: #feb21a;
+}
+
+a {
+  font-weight: bold;
+  text-decoration: none;
+  color: #FDF4E3;
+  font-size: 2.5rem;
+}
+
+a:hover {
+  background-color: #ed3f27;
+  color: #fdf4e3;
+}
+
+a:visited {
+  color: #fdf4e3;
+}
+
+a.section {
+  font-weight: bold;
+  text-decoration: none;
+  color: #134686;
+  font-size: 1.1rem;
+  text-decoration: underline dashed;
+}
+
+a.section:hover {
+  background-color: #feb21a;
+  color: #134686;
+}
+
+a.section :visited {
+  color: #134686;
+}
+
+ul {
+    list-style: none;
+    flex: 1 1 300px;
+    margin: 1rem;
+    padding: 1.5rem;
+    font-weight: bold;
+    line-height: 3rem;
+    text-decoration: none;
+}
+
+section {
+    background-color: #fdf4e3;
+    padding: 1.5rem;
+    text-align: left;
+    margin: 1.5rem;
+
+}
+
+p {
+    margin: 1rem;
+    font-size: 1.1rem;
+    color: #2e2d2d;
+    letter-spacing: normal;
+    font-weight: normal;
+
+}
+
+footer {
+  background-color: #134686;
+  color: #fdfefe;
+  text-align: center;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: normal;
+    margin: 20px;
+}
+
+h4 {
+  color: #2e2d2d;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 1rem;
+  text-align: center;
+}
